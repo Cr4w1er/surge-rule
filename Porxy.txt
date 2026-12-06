@@ -7,5 +7,6 @@ DOMAIN-KEYWORD,coomer
 DOMAIN-KEYWORD,e-hentai
 DOMAIN-KEYWORD,exhentai
 DOMAIN-KEYWORD,asmr
+DOMAIN-KEYWORD,webtoonguide
 
 DOMAIN-SUFFIX,uuss.uk
