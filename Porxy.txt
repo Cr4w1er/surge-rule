@@ -8,5 +8,6 @@ DOMAIN-KEYWORD,e-hentai
 DOMAIN-KEYWORD,exhentai
 DOMAIN-KEYWORD,asmr
 DOMAIN-KEYWORD,webtoonguide
+DOMAIN-KEYWORD,itubego
 
 DOMAIN-SUFFIX,uuss.uk
