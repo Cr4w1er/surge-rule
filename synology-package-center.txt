@@ -1,0 +1,13 @@
+# Synology Package Center downloads and updates (DSM 6.2 and DSM 7.x)
+# https://kb.synology.com/en-us/DSM/tutorial/What_websites_does_Synology_NAS_connect_to_when_running_services_or_updating_software
+DOMAIN,cndl.synology.cn
+DOMAIN,download.synology.com
+DOMAIN,global.download.synology.com
+DOMAIN,global.synologydownload.com
+DOMAIN,pkgupdate7.synology.com
+DOMAIN,pkgautoupdate7.synology.com
+DOMAIN,pkgautoupdate7.synology.cn
+DOMAIN,pkgautoupdate.synologyupdate.com
+DOMAIN,pkgupdate.synology.com
+DOMAIN,pkgautoupdate.synology.com
+DOMAIN,pkgautoupdate.synology.cn
